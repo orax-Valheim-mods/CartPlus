@@ -1,0 +1,9 @@
+{
+  "name": "CartPlus",
+  "description": "Quick attach/detach, cart does not detach automatically, no cart damage.",
+  "version_number": "0.1.0",
+  "website_url": "https://github.com/orax-Valheim-mods",
+  "dependencies": [
+    "denikson-BepInExPack_Valheim-5.4.2333"
+  ]
+}
